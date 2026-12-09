@@ -26,4 +26,3 @@ npm run build
 ## Ekran görüntüsü
 
 ![Görev Defteri uygulaması](./screenshots/gorev-defteri.png)
-
